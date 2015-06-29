@@ -26,13 +26,3 @@ One idea is that enemies should not share similar networks on twitter (not have 
 #### 3. Connecting trolls
 
 This is a problem of social engineering. Given two trolls we need to somehow instigate or redirect an argument so that they engage. Something like "lol @chemtrailz420 read what @jesus_is_lord1 says about this, idiot" (except, you know, good).
-
-___
-
-## Nuts and bolts
-
-We need a lot of access to Twitter. Using tweepy as a python library for the twitter API.
-
-We also need a twitter account (if only for testing the API).
-
-@hbbtstar is creating some database magic (*insert details here*) which will provide the database on which other components will run. @corcra and @rocketnight1 will do some machine learning magics.
