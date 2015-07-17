@@ -6,6 +6,10 @@ What we have so far is: tweets, users, and ways to query on the tweet's hashtags
 
 We could maybe have the bot respond to POST requests, to change its focus hashtag.
 
+A quick overview of what I'm thinking: so since the API is pretty rate-limited, but we also want to respond quickly to trending hashtags, I'm thinking of two components to this. One is an ongoing search and storage system: given a list of hashtags, the bot will continue to issue API requests at the rate limit and suck down data that we can use for training purposes.
+
+However, the bot should also respond to trends: given a trending hashtag, it can pull down a search on a hashtag, look at the authors involved, and match them against known trolls in the database. 
+
 ## Machine Learning (@corcra, @rocketknight1)
 
 Detecting trolls, detecting counter-trolls, connecting trolls. All in a bot's work.
